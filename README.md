@@ -84,7 +84,7 @@ We advise to run all examples through Google Colab for the easiest setup. Google
 
 We attempted to put as much information into the book without it being overwhelming. However, even with a 400-page book there is still much to discover! 
 
-We continue to create more guides that compliment the book and go more in-depth into new and [exciting topics]((bonus/)):
+We continue to create more guides that compliment the book and go more in-depth into new and [exciting topics](bonus/):
 
 | [A Visual Guide to Mamba](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state)             |  [A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) | [The Illustrated Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/) |
 :-------------------------:|:-------------------------:|:-------------------------:

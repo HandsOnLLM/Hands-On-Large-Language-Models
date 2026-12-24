@@ -84,13 +84,15 @@ We advise to run all examples through Google Colab for the easiest setup. Google
 
 We attempted to put as much information into the book without it being overwhelming. However, even with a 400-page book there is still much to discover! 
 
-We continue to create more guides that compliment the book and go more in-depth into new and [exciting topics]((bonus/)):
+We continue to create free visual guides that complement the book and go more in-depth into new and [exciting topics](bonus/):
 
-| [A Visual Guide to Mamba](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state)             |  [A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) | [The Illustrated Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/) |
-:-------------------------:|:-------------------------:|:-------------------------:
-![](images/mamba.png)  |  ![](images/quant.png) |  ![](images/diffusion.png)
-**[A Visual Guide to Mixture of Experts](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts)**  | **[A Visual Guide to Reasoning LLMs](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms)**  |  **[The Illustrated DeepSeek-R1](https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1)**
-![](images/moe.png)  |  ![](images/reasoning.png) |  ![](images/deepseek.png)
+| [A Visual Guide to Quantization](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) | [A Visual Guide to Mamba](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state) | [A Visual Guide to Mixture of Experts](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts) |
+|:---:|:---:|:---:|
+| [<img src="images/quant.png" width="300" alt="A Visual Guide to Quantization">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-quantization) | [<img src="images/mamba.png" width="300" alt="A Visual Guide to Mamba">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mamba-and-state) | [<img src="images/moe.png" width="300" alt="A Visual Guide to Mixture of Experts">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-mixture-of-experts) |
+| **[The Illustrated Stable Diffusion](https://jalammar.github.io/illustrated-stable-diffusion/)** | **[A Visual Guide to Reasoning LLMs](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms)** | **[The Illustrated DeepSeek-R1](https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1)** |
+| [<img src="images/diffusion.png" width="300" alt="The Illustrated Stable Diffusion">](https://jalammar.github.io/illustrated-stable-diffusion/) | [<img src="images/reasoning.png" width="300" alt="A Visual Guide to Reasoning LLMs">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-reasoning-llms) | [<img src="images/deepseek.png" width="300" alt="The Illustrated DeepSeek-R1">](https://newsletter.languagemodels.co/p/the-illustrated-deepseek-r1) |
+| **[A Visual Guide to LLM Agents](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-llm-agents)** | **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)** | **[A Visual Guide to Looped Transformers](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers)** |
+| [<img src="images/agents.png" width="300" alt="A Visual Guide to LLM Agents">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-llm-agents) | [<img src="images/agent_harnesses.png" width="300" alt="A Visual Guide to Agent Harnesses">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) | [<img src="images/looped_transformers.png" width="300" alt="A Visual Guide to Looped Transformers">](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers) |
 
 ## Citation
 
